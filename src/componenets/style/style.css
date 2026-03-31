@@ -1,0 +1,9 @@
+.scr {
+    height: 100vh;
+}
+
+.navbar {
+    height: 100px;
+    background-color: lightgray;
+    width: 100%;
+}
